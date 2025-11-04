@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>História do BTS</title>
+    <style>
+        /* Reset e fontes */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #f3e8ff; /* lilás claro de fundo */
+            color: #333;
+        }
+
+        header {
+            background-color: #7851A9; /* BTS Purple */
+            color: #fff;
+            padding: 30px 20px;
+            text-align: center;
+            border-bottom-left-radius: 20px;
+            border-bottom-right-radius: 20px;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+        }
+
+        nav {
+            background-color: #9b75d6; /* roxo claro complementar */
+            border-radius: 10px;
+            margin: 20px auto;
+            max-width: 900px;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin: 0 10px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 12px 18px;
+            display: block;
+            border-radius: 10px;
+            transition: background 0.3s;
+        }
+
+        nav ul li a:hover {
+            background-color: #7851A9;
+        }
+
+        section {
+            padding: 50px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        section h2 {
+            color: #7851A9;
+            margin-bottom: 25px;
+            font-size: 2.2rem;
+            text-align: center;
+        }
+
+        section p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        .members, .albums, .achievements, .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background-color: #f3e8ff;
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: 0 8px 15px rgba(120, 81, 169, 0.3);
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 12px 20px rgba(120, 81, 169, 0.5);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 15px;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            background-color: #7851A9;
+            color: #fff;
+            text-align: center;
+            padding: 25px 20px;
+            margin-top: 50px;
+            border-top-left-radius: 20px;
+            border-top-right-radius: 20px;
+        }
+
+        @media(max-width: 600px){
+            nav ul {
+                flex-direction: column;
+            }
+        }
+         /* Reset e fontes */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #f3e8ff;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        header {
+            background-color: #7851A9;
+            color: #fff;
+            padding: 30px 20px;
+            text-align: center;
+            border-bottom-left-radius: 20px;
+            border-bottom-right-radius: 20px;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+        }
+
+        nav {
+            background-color: #9b75d6;
+            border-radius: 10px;
+            margin: 20px auto;
+            max-width: 900px;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin: 8px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 12px 18px;
+            display: block;
+            border-radius: 10px;
+            transition: background 0.3s;
+        }
+
+        nav ul li a:hover {
+            background-color: #7851A9;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        section h2 {
+            color: #7851A9;
+            margin-bottom: 25px;
+            font-size: 2rem;
+            text-align: center;
+        }
+
+        section p {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        .members, .albums, .achievements, .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background-color: #f3e8ff;
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: 0 8px 15px rgba(120, 81, 169, 0.3);
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 12px 20px rgba(120, 81, 169, 0.5);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 15px;
+            margin-bottom: 15px;
+            object-fit: cover;
+        }
+
+        footer {
+            background-color: #7851A9;
+            color: #fff;
+            text-align: center;
+            padding: 25px 20px;
+            margin-top: 50px;
+            border-top-left-radius: 20px;
+            border-top-right-radius: 20px;
+        }
+
+        /* 🌙 Botão modo escuro fixo */
+        #themeToggle {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #7851A9;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 55px;
+            height: 55px;
+            font-size: 1.5rem;
+            cursor: pointer;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s, background 0.3s;
+            z-index: 1000;
+        }
+
+        #themeToggle:hover {
+            background-color: #9b75d6;
+            transform: scale(1.1);
+        }
+
+        /* 🌑 Estilos modo escuro */
+        body.dark-mode {
+            background-color: #1e1b29;
+            color: #eee;
+        }
+
+        body.dark-mode header,
+        body.dark-mode nav,
+        body.dark-mode footer {
+            background-color: #3c2a67;
+        }
+
+        body.dark-mode .card {
+            background-color: #2c2445;
+            color: #ddd;
+            box-shadow: 0 6px 15px rgba(255, 255, 255, 0.1);
+        }
+
+        body.dark-mode nav ul li a {
+            color: #fff;
+        }
+
+        body.dark-mode nav ul li a:hover {
+            background-color: #9b75d6;
+        }
+
+        /* 📱 Ajustes para celular */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            header p {
+                font-size: 1rem;
+            }
+
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            section {
+                padding: 25px 15px;
+            }
+
+            .card {
+                padding: 15px;
+            }
+
+            .card img {
+                max-height: 300px;
+            }
+
+            #themeToggle {
+                width: 50px;
+                height: 50px;
+                font-size: 1.3rem;
+            }
+        }
+
+        /* ✨ Mensagem animada */
+        #welcomeMsg {
+            position: fixed;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: #7851A9;
+            color: white;
+            padding: 15px 25px;
+            border-radius: 30px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            animation: fadeOut 4s ease forwards;
+            font-weight: bold;
+            z-index: 999;
+        }
+
+        @keyframes fadeOut {
+            0% { opacity: 1; }
+            80% { opacity: 1; }
+            100% { opacity: 0; display: none; }
+        }
+        
+      /* 💜 Estilo da mensagem */
+    .popup {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background-color: white;
+      color: purple;
+      border: 3px solid purple;
+      border-radius: 20px;
+      padding: 25px 35px;
+      font-size: 20px;
+      font-weight: bold;
+      text-align: center;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      z-index: 9999;
+      display: none;
+      animation: fadeInOut 3s ease;
+    }
+
+    /* ✨ Animação suave */
+    @keyframes fadeInOut {
+      0% { opacity: 0; transform: translate(-50%, -60%); }
+      20% { opacity: 1; transform: translate(-50%, -50%); }
+      80% { opacity: 1; transform: translate(-50%, -50%); }
+      100% { opacity: 0; transform: translate(-50%, -40%); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 💜 Mensagem -->
+  <div id="popup" class="popup">
+    💜 Bem-vindo(a) ao Universo Bangtan Boys! 💜
+  </div>
+
+  <script>
+    // Mostra a mensagem quando a página abre
+    window.addEventListener("load", () => {
+      const popup = document.getElementById("popup");
+      popup.style.display = "block";
+
+      // Some depois de 3 segundos
+      setTimeout(() => {
+        popup.style.display = "none";
+      }, 3000);
+    });
+  </script>
+
+    <header>
+        <h1>Universe Bangtan Boys💜</h1>
+        <p>Da Coreia do Sul para o mundo inteiro 💜</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#historia">História</a></li>
+            <li><a href="#membros">Membros</a></li>
+            <li><a href="#discografia">Discografia</a></li>
+            <li><a href="#conquistas">Conquistas</a></li>
+            <li><a href="#galeria">Galeria</a></li>
+        </ul>
+    </nav>
+    <!-- História -->
+<section id="historia" class="py-12 sm:py-16 px-5 bg-gradient-to-b from-purple-50 to-white">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-3xl sm:text-4xl font-bold text-purple-700 mb-10 text-center">
+      💜 História do BTS 💜
+    </h2>
+
+    <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+      <!-- Card 1 -->
+      <div class="bg-white rounded-3xl shadow-xl p-6 transition transform hover:-translate-y-2 hover:shadow-purple-200">
+        <h3 class="text-xl font-semibold text-purple-600 mb-3">Início</h3>
+        <p class="leading-relaxed">
+          O <strong>BTS (Bangtan Sonyeondan / Beyond The Scene)</strong> foi formado pela BigHit Entertainment
+          e estreou em <strong>13 de junho de 2013</strong> com o single <em>No More Dream</em>, trazendo hip-hop autêntico
+          e mensagens sobre juventude e sonhos.
+        </p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white rounded-3xl shadow-xl p-6 transition transform hover:-translate-y-2 hover:shadow-purple-200">
+        <h3 class="text-xl font-semibold text-purple-600 mb-3">Membros</h3>
+        <p class="leading-relaxed">
+          🌟 <strong>RM, Jin, Suga, J-Hope, Jimin, V e Jungkook</strong> 🌟<br>
+          O grupo conquistou fãs ao redor do mundo — os <strong>ARMY</strong> — com letras profundas,
+          performances poderosas e conexão sincera com os fãs.
+        </p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white rounded-3xl shadow-xl p-6 transition transform hover:-translate-y-2 hover:shadow-purple-200">
+        <h3 class="text-xl font-semibold text-purple-600 mb-3">Álbuns</h3>
+        <p class="leading-relaxed">
+          🎶 <strong>Wings, Love Yourself, BE</strong> 🎶<br>
+          Cada álbum conta histórias sobre amor, crescimento e autoconhecimento, quebrando recordes na Billboard 200
+          e inspirando milhões de pessoas.
+        </p>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="bg-white rounded-3xl shadow-xl p-6 transition transform hover:-translate-y-2 hover:shadow-purple-200">
+        <h3 class="text-xl font-semibold text-purple-600 mb-3">Impacto Social</h3>
+        <p class="leading-relaxed">
+          💖 O BTS apoia causas como saúde mental, campanhas contra bullying e projetos sociais, 
+          promovendo mensagens de amor-próprio e empatia em todo o mundo.
+        </p>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="bg-white rounded-3xl shadow-xl p-6 transition transform hover:-translate-y-2 hover:shadow-purple-200 sm:col-span-2 lg:col-span-1">
+        <h3 class="text-xl font-semibold text-purple-600 mb-3">Legado</h3>
+        <p class="leading-relaxed">
+          🌌 Hoje, o <strong>BTS</strong> é reconhecido como um dos grupos mais influentes do mundo,
+          unindo música, arte e inspiração — e levando o orgulho da cultura coreana para o planeta.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <section id="membros">
+        <h2>Membros</h2>
+        <div class="members">
+            <div class="card">
+                <img src="rm.jpg"alt="RM">
+                <h3>RM</h3>
+                <p>RM (Kim Nam-joon) é o líder do grupo BTS. Rapper, compositor e produtor, ele é conhecido por suas letras profundas e seu amor pela arte. Nascido em 12/09/1994, começou no hip-hop underground antes de estrear com o BTS. Também possui trabalhos solo, como Mono, Indigo e Right Place, Wrong Person.</p>
+            </div>
+            <div class="card">
+                <img src="jin.jpg" alt="Jin">
+                <h3>Jin</h3>
+                <p>Jin (Kim Seok-jin) é vocalista e visual do grupo BTS.
+Conhecido por seu humor, carisma e autoconfiança, ele se tornou famoso pelo apelido “Worldwide Handsome.”
+Nascido em 04/12/1992, entrou na BigHit e estreou com o BTS em 2013.
+Também possui trabalho solo, como o single The Astronaut.</p>
+            </div>
+            <div class="card">
+                <img src="suga.jpg" alt="Suga">
+                <h3>Suga</h3>
+                <p>Suga (Min Yoon-gi) é rapper e compositor do grupo BTS.
+Reconhecido por suas letras introspectivas e habilidade em produção musical, ele também se destaca pelo seu estilo único.
+Nascido em 09/03/1993, começou na cena de hip-hop underground antes de estrear com o BTS em 2013.
+Também possui trabalhos solo, como as mixtapes Agust D e D-2.</p>
+            </div>
+            <div class="card">
+                <img src="j-hope.jpg" alt="J-Hope">
+                <h3>J-Hope</h3>
+                <p>J-Hope (Jung Ho-seok) é rapper e dançarino do grupo BTS.
+Conhecido por sua energia, carisma e habilidades de dança, ele também contribui como compositor e produtor.
+Nascido em 18/02/1994, entrou na BigHit e estreou com o BTS em 2013.
+Também possui trabalhos solo, como o álbum Jack In The Box e a mixtape Hope World.</p>
+                <p></p>
+            </div>
+            <div class="card">
+                <img src="jimin.jpg" alt="Jimin">
+                <h3>Jimin</h3>
+                <p>Jimin (Park Ji-min) é vocalista e dançarino do grupo BTS.
+Conhecido por seu carisma, expressividade e presença de palco, ele também contribui com vocais emocionantes nas músicas.
+Nascido em 13/10/1995, entrou na BigHit e estreou com o BTS em 2013.
+Também possui trabalhos solo, como as faixas Lie, Serendipity e Like Crazy.</p>
+            </div>
+            <div class="card">
+                <img src="v.jpg" alt="V">
+                <h3>V</h3>
+                <p>V (Kim Tae-hyung) é vocalista do grupo BTS.
+Reconhecido por sua voz profunda e versátil, além de estilo único e atuação em produções artísticas.
+Nascido em 30/12/1995, entrou na BigHit e estreou com o BTS em 2013.
+Também possui trabalhos solo, como Stigma, Singularity e o álbum Layover.</p>
+            </div>
+            <div class="card">
+                <img src="Jungkook.jpg" alt="Jungkook">
+                <h3>Jungkook</h3>
+                <p>Jungkook (Jeon Jung-kook) é vocalista, dançarino e maknae do grupo BTS.
+Conhecido por sua voz potente, habilidades de dança e carisma, ele também contribui em composições e produção.
+Nascido em 01/09/1997, entrou na BigHit e estreou com o BTS em 2013.
+Também possui trabalhos solo, como as faixas Euphoria, My Time e Seven.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="discografia">
+        <h2>Discografia</h2>
+        <div class="albums">
+            <div class="card">
+                <h3>2 Cool 4 Skool (2013)</h3>
+                <p>Álbum de debut, estilo hip-hop e temas adolescentes.</p>
+            </div>
+            <div class="card">
+                <h3>Wings (2016)</h3>
+                <p>Exploração de tentação e amadurecimento.</p>
+            </div>
+            <div class="card">
+                <h3>Love Yourself: Tear (2018)</h3>
+                <p>Primeiro álbum a entrar no topo da Billboard 200.</p>
+            </div>
+            <div class="card">
+                <h3>Map of the Soul: 7 (2020)</h3>
+                <p>Reflexão sobre a trajetória do grupo e suas identidades.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="conquistas">
+        <h2>Conquistas</h2>
+        <div class="achievements">
+            <div class="card">
+                <h3>Billboard 200</h3>
+                <p>Primeiro grupo de K-pop a atingir o topo da Billboard 200.</p>
+            </div>
+            <div class="card">
+                <h3>Grammy</h3>
+                <p>Indicações ao Grammy e reconhecimento internacional.</p>
+            </div>
+            <div class="card">
+                <h3>UNICEF</h3>
+                <p>Campanhas sociais como "Love Myself" para combater a violência infantil.</p>
+            </div>
+            <div class="card">
+                <h3>Recordes de YouTube</h3>
+                <p>Vídeos com bilhões de visualizações e lançamentos virais.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria">
+        <h2>Galeria</h2>
+        <div class="gallery">
+            <div class="card">
+                <img src="btstuor love.jpeg" alt="Show BTS">
+                <p>Turnê mundial "Love Yourself: Speak Yourself"</p>
+            </div>
+            <div class="card">
+                <img src="BTSONU.webp"alt="BTS 2019">
+                <p>Foto oficial do grupo na ONU </p>
+            </div>
+            <div class="card">
+                <img src="Music Awards 2019.webp" alt="Billboard">
+                <p>Performance no Billboard Music Awards 2019</p>
+            </div>
+            <div class="card">
+                <img src="bt21.webp"alt="BT21">
+                <p>Foto oficial do BT21 </p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Universe Bangtan Boys💜 | Desenvolvido para você 💜</p>
+    </footer>
+   <!-- Botão modo escuro -->
+<button id="themeToggle">🌙</button>
+
+
+ <script>
+    
+    // 🌙 Alternar modo escuro/claro
+    const themeBtn = document.getElementById("themeToggle");
+    themeBtn.addEventListener("click", () => {
+        document.body.classList.toggle("dark-mode");
+        themeBtn.textContent = document.body.classList.contains("dark-mode") ? "☀️" : "🌙";
+    });
+
+    // 💫 Rolagem suave para os links do menu
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function(e) {
+            e.preventDefault();
+            const destino = document.querySelector(this.getAttribute("href"));
+            destino.scrollIntoView({ behavior: "smooth" });
+        });
+    });
+</script>
+</body>
+
+</html>
